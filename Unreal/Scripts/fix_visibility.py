@@ -1,0 +1,10 @@
+import unreal as u
+m=u.load_asset('/Game/REEarth/Valley/Materials/M_ValleyPalette')
+e=u.MaterialEditingLibrary.create_material_expression(m,u.MaterialExpressionVertexColor,-700,500)
+s=u.MaterialEditingLibrary.create_material_expression(m,u.MaterialExpressionMultiply,-450,500)
+s.set_editor_property('const_b',0.22)
+u.MaterialEditingLibrary.connect_material_expressions(e,'RGB',s,'A')
+u.MaterialEditingLibrary.connect_material_property(s,'',u.MaterialProperty.MP_EMISSIVE_COLOR)
+m.set_editor_property('two_sided',True)
+u.EditorAssetLibrary.save_loaded_asset(m,False)
+u.log('RE_VISIBILITY_FIX SUCCESS')

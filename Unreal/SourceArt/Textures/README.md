@@ -1,0 +1,1 @@
+Original procedurally generated 256 x 256 textures for Project RE:Earth. Regenerate with Scripts/generate_surface_textures.py using Python 3. No external image assets. The map uses +X north and +Y east.
