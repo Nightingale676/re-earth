@@ -2,7 +2,7 @@
 
 - Repository: https://github.com/Nightingale676/re-earth
 - Download landing page: https://nightingale676.github.io/re-earth/ 
-- Windows builds: https://github.com/Nightingale676/re-earth/releases/latest/download/Project-REEarth-Windows-v0.1.0.zip (287.7 MB; extract the complete build)
+- Windows builds: https://github.com/Nightingale676/re-earth/releases/latest/download/Project-REEarth-Windows-v0.1.1.zip (287.7 MB; extract the complete build)
 - Game-file upload limit shown in the form: 1 GB. Confirm the form accepts ZIP; Unreal builds require their data folders.
 - Gameplay recording: maximum 90 seconds and 100 MB, or the public-access Drive link requested by the organizers. No demo video is included yet.
 

@@ -1,9 +1,9 @@
-﻿{
-  "file": "Project-REEarth-Windows-v0.1.0.zip",
-  "bytes": 287698623,
+{
+  "file": "Project-REEarth-Windows-v0.1.1.zip",
+  "bytes": 287686417,
   "megabytes": 287.7,
-  "sha256": "03bf26cac08e47194cefa5c1d56ef570a693bdda569aa8414d6d26956016c58a",
+  "sha256": "ff2f03ba42dbfd492f71959da286603329e6b531d18ae8764b8a82089e1c23f8",
   "zip_integrity": "PASS",
-  "standalone_native_render": "PASS",
+  "compiled_repair_validation": "PASS",
   "editor_required": false
 }

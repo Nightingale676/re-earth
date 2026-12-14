@@ -6,9 +6,11 @@ Built with **Unreal Engine 5.9** for Windows / DirectX 11. This is a playable pr
 
 ![New Dawn story opening](docs/images/story-opening.png)
 
+> **Simplified repairs (v0.1.1):** approach a repair control and press **E** once to resolve the entire site and turn its minimap marker green.
+
 ## 🎮 Play
 
-[⬇️ Download Windows build — 287.7 MB](https://github.com/Nightingale676/re-earth/releases/latest/download/Project-REEarth-Windows-v0.1.0.zip) · [🌐 Project website](https://nightingale676.github.io/re-earth/)
+[⬇️ Download Windows build — 287.7 MB](https://github.com/Nightingale676/re-earth/releases/latest/download/Project-REEarth-Windows-v0.1.1.zip) · [🌐 Project website](https://nightingale676.github.io/re-earth/)
 
 The hosted website provides project information and downloads; the Unreal build runs on Windows.
 
