@@ -1,0 +1,20 @@
+{
+  "opening": [
+    {"title":"2050 | THE LAST SIGNAL","body":"You wake inside New Dawn's abandoned research outpost.\nYears of heat, floods and failed infrastructure emptied the valley.\nOnly ECHO, the team's field AI, is still online.\n\nA broken radio catches a voice:\nMEERA: We have families on the road. Can New Dawn be home again?"},
+    {"title":"THREE LIFELINES","body":"ECHO: The team left three systems worth saving.\nA solar microgrid. Monsoon channels. A native greenbelt.\n\nPower can keep food cool and run the water pump.\nStored rainwater can support the next growing season.\nA healthy greenbelt can protect the soil and bring life back."},
+    {"title":"BRING NEW DAWN HOME","body":"Your task: make the valley safe for returning families.\nStart with POWER, then recover water and restore the habitat.\nYou can explore and repair the regions in any order.\n\nH asks ECHO for environmental advice. N opens this journal.\nFollow the yellow story route and the labelled repair controls."}
+  ],
+  "resume":{"title":"NEW DAWN | THE WORK CONTINUES","body":"MEERA: Your signal reached us. We are still listening.\n\nThe valley needs reliable power, retained rainwater and a living\ngreenbelt before the families can return.\n\nCompleted repairs are remembered. Follow your current objective.\nH asks ECHO for advice. N reopens this journal."},
+  "ending":{"title":"NEW DAWN | HOME AGAIN","body":"MEERA: The cold store is holding. The channels are clear.\nYour signal says the greenbelt is safe. We can return.\n\nECHO: You did not rebuild a city in a day.\nYou restored the systems that give one a future.\n\nNew Dawn is ready for its people. The work of rebuilding begins."},
+  "chapters":[
+    {"title":"CHAPTER 1 | A LIGHT IN THE RUINS","objective":"Restore POWER: keep irrigation and food cooling supplied through cloud.","tag":"GridProblem"},
+    {"title":"CHAPTER 2 | SAVE EVERY DROP","objective":"Restore FLOOD controls: protect the shops and retain 6,000 L for irrigation.","tag":"FloodProblem"},
+    {"title":"CHAPTER 3 | ROOM FOR LIFE","objective":"Restore HABITAT: clear the dumped waste and protect native planting.","tag":"HabitatProblem"},
+    {"title":"NEW DAWN | HOME AGAIN","objective":"All three lifelines are restored. N: read the final transmission.","tag":"None"}
+  ],
+  "milestones":{
+    "power":"MEERA | A LIGHT IN THE RUINS\nThe cold store is holding. Food can last through the journey.\nECHO: The irrigation feeder can now supply the storage pump.",
+    "water":"MEERA | SAVE EVERY DROP\nThe shops are dry, and rainwater is saved for the growing season.\nECHO: Recovery means retaining water, not sending the problem downstream.",
+    "habitat":"MEERA | ROOM FOR LIFE\nThe waste is cleared. Native plants have room to recover.\nECHO: A settlement needs living soil as much as working machines."
+  }
+}
