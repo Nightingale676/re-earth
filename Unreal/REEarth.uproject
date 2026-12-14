@@ -1,0 +1,57 @@
+{
+    "FileVersion":  3,
+    "EngineAssociation":  "5.9",
+    "Category":  "Games",
+    "Description":  "Project RE:Earth - low-poly exploration",
+    "Plugins":  [
+                    {
+                        "Name":  "PythonScriptPlugin",
+                        "Enabled":  true
+                    },
+                    {
+                        "Name":  "EditorScriptingUtilities",
+                        "Enabled":  true
+                    },
+                    {
+                        "Name":  "EnhancedInput",
+                        "Enabled":  true
+                    },
+                    {
+                        "Name":  "GeometryScripting",
+                        "Enabled":  true
+                    },
+                    {
+                        "Name":  "ControlRig",
+                        "Enabled":  true
+                    },
+                    {
+                        "Name":  "FullBodyIK",
+                        "Enabled":  true
+                    },
+                    {
+                        "Name":  "IKRig",
+                        "Enabled":  true
+                    },
+                    {
+                        "Name":  "AnimationWarping",
+                        "Enabled":  true
+                    },
+                    {
+                        "Name":  "AnimationData",
+                        "Enabled":  true
+                    },
+                    {
+                        "Name":  "ACLPlugin",
+                        "Enabled":  true
+                    },
+                    {
+                        "Name":  "Niagara",
+                        "Enabled":  true
+                    },
+                    {
+                        "Name":  "AndroidFileServer",
+                        "Enabled":  false
+                    }
+                ],
+    "DisableEnginePluginsByDefault":  true
+}
