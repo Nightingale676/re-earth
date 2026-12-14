@@ -63,5 +63,4 @@ See [third-party notices](THIRD_PARTY_NOTICES.md). Epic template content retains
 
 ## Build the standalone Windows release
 
-Run **Build Windows.cmd** with Unreal Engine 5.9 installed. The export profile uses the installed engine's prebuilt shipping target, disables editor-only/unused authoring plugins, cooks the main map and archives the runtime under Submission/Windows. It keeps the authoring project descriptor unchanged. See Unreal/Package-Windows.ps1. The tested v0.1.0 ZIP is 287.7 MB; extract all files and run REEarth.exe.
-
+Run **Build Windows.cmd** with Unreal Engine 5.9 installed. The export profile uses the installed engine's prebuilt shipping target, disables editor-only/unused authoring plugins, cooks the main map and archives the runtime under `Submission/Windows`. It keeps the authoring project descriptor unchanged. See `Unreal/Package-Windows.ps1`. The tested v0.1.0 ZIP is 287.7 MB; extract all files and run `REEarth.exe`.
