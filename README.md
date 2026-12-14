@@ -1,12 +1,14 @@
-# Project RE:Earth
+﻿# Project RE:Earth
 
 A third-person environmental restoration adventure set in India in 2050. Work with ECHO, an offline AI advisor, to restore power, manage floodwater and revive native habitat so families can return to New Dawn.
 
-Built with **Unreal Engine 5.9** for Windows / DirectX 11. This is a playable prototype for **Game for Good 2026 � Track 1: Gaming for Social Impact**.
+Built with **Unreal Engine 5.9** for Windows / DirectX 11. This is a playable prototype for **Game for Good 2026 — Track 1: Gaming for Social Impact**.
 
 ![New Dawn story opening](docs/images/story-opening.png)
 
 ## Play
+
+[Download Windows build — 287.7 MB](https://github.com/Nightingale676/re-earth/releases/latest/download/Project-REEarth-Windows-v0.1.0.zip) · [Game download page](https://nightingale676.github.io/re-earth/)
 
 Windows download builds are published on the [Releases page](https://github.com/Nightingale676/re-earth/releases). A standalone build must be extracted with its complete data folders before launching the included executable; do not copy the `.exe` by itself.
 
@@ -14,7 +16,7 @@ To play from source, install Unreal Engine **5.9**, open `Unreal/REEarth.uprojec
 
 ## The game
 
-- Explore a 200 � 200 metre valley connecting New Dawn, the Silent Grid and Forgotten Forest.
+- Explore a 200 × 200 metre valley connecting New Dawn, the Silent Grid and Forgotten Forest.
 - Diagnose a solar microgrid, trace safe wiring and balance essential loads through a cloud front.
 - Route monsoon water without flooding neighbouring shops; retain rainwater for irrigation. The grid's irrigation feeder powers the storage pump.
 - Clear the habitat patch and reveal native planting. Repairs change debris, vegetation, lights and settlement dressing.
@@ -58,3 +60,8 @@ This is a short playable restoration prototype. Water and energy use simplified 
 ## Credits
 
 See [third-party notices](THIRD_PARTY_NOTICES.md). Epic template content retains its applicable Epic terms; MakeHuman base assets and selected ambientCG materials retain their documented CC0 terms. This repository does not relicense third-party assets.
+
+## Build the standalone Windows release
+
+Run **Build Windows.cmd** with Unreal Engine 5.9 installed. The export profile uses the installed engine's prebuilt shipping target, disables editor-only/unused authoring plugins, cooks the main map and archives the runtime under Submission/Windows. It keeps the authoring project descriptor unchanged. See Unreal/Package-Windows.ps1. The tested v0.1.0 ZIP is 287.7 MB; extract all files and run REEarth.exe.
+
