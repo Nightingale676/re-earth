@@ -1,0 +1,72 @@
+{
+  "Rock": {
+    "id": "Rock058",
+    "page": "https://ambientcg.com/view?id=Rock058",
+    "download": "https://ambientcg.com/get?file=Rock058_1K-JPG.zip",
+    "license": "CC0-1.0",
+    "license_page": "https://docs.ambientcg.com/license/",
+    "sha256": "4d47ea9579507e4a410d87a78037d0b9c1fb5ecb6cbeba073f5ea0e13b95aa22",
+    "maps": {
+      "Color": "Rock058/Rock058_1K-JPG_Color.jpg",
+      "Normal": "Rock058/Rock058_1K-JPG_NormalDX.jpg",
+      "Roughness": "Rock058/Rock058_1K-JPG_Roughness.jpg"
+    },
+    "resolution": 1024
+  },
+  "Ground": {
+    "id": "Ground037",
+    "page": "https://ambientcg.com/view?id=Ground037",
+    "download": "https://ambientcg.com/get?file=Ground037_1K-JPG.zip",
+    "license": "CC0-1.0",
+    "license_page": "https://docs.ambientcg.com/license/",
+    "sha256": "4e69db2b7251b1736fa70fe6fe4ab80d64bd220117dd5dd4c7caaead51c2574e",
+    "maps": {
+      "Color": "Ground037/Ground037_1K-JPG_Color.jpg",
+      "Normal": "Ground037/Ground037_1K-JPG_NormalDX.jpg",
+      "Roughness": "Ground037/Ground037_1K-JPG_Roughness.jpg"
+    },
+    "resolution": 1024
+  },
+  "Plaster": {
+    "id": "Plaster007",
+    "page": "https://ambientcg.com/view?id=Plaster007",
+    "download": "https://ambientcg.com/get?file=Plaster007_1K-JPG.zip",
+    "license": "CC0-1.0",
+    "license_page": "https://docs.ambientcg.com/license/",
+    "sha256": "75c7d96a8e60c4c5073767508e34e88c73677a3641e40bb8aaa0f1d6674391c0",
+    "maps": {
+      "Color": "Plaster007/Plaster007_1K-JPG_Color.jpg",
+      "Normal": "Plaster007/Plaster007_1K-JPG_NormalDX.jpg",
+      "Roughness": "Plaster007/Plaster007_1K-JPG_Roughness.jpg"
+    },
+    "resolution": 1024
+  },
+  "Wood": {
+    "id": "Wood049",
+    "page": "https://ambientcg.com/view?id=Wood049",
+    "download": "https://ambientcg.com/get?file=Wood049_1K-JPG.zip",
+    "license": "CC0-1.0",
+    "license_page": "https://docs.ambientcg.com/license/",
+    "sha256": "74ec51bcf5ddfc2e9af6205dc5cbcc90ad51c22117e013ff8b1c7258f8ecbc69",
+    "maps": {
+      "Color": "Wood049/Wood049_1K-JPG_Color.jpg",
+      "Normal": "Wood049/Wood049_1K-JPG_NormalDX.jpg",
+      "Roughness": "Wood049/Wood049_1K-JPG_Roughness.jpg"
+    },
+    "resolution": 1024
+  },
+  "Roof": {
+    "id": "RoofingTiles014B",
+    "page": "https://ambientcg.com/view?id=RoofingTiles014B",
+    "download": "https://ambientcg.com/get?file=RoofingTiles014B_1K-JPG.zip",
+    "license": "CC0-1.0",
+    "license_page": "https://docs.ambientcg.com/license/",
+    "sha256": "62a52cd30b95a91b159fedf3b7f056f88316f16ec479daae285937052fe181f9",
+    "maps": {
+      "Color": "RoofingTiles014B/RoofingTiles014B_1K-JPG_Color.jpg",
+      "Normal": "RoofingTiles014B/RoofingTiles014B_1K-JPG_NormalDX.jpg",
+      "Roughness": "RoofingTiles014B/RoofingTiles014B_1K-JPG_Roughness.jpg"
+    },
+    "resolution": 1024
+  }
+}
