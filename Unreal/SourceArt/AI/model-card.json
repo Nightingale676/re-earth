@@ -1,0 +1,20 @@
+{
+  "type": "supervised CART classification",
+  "training_source": "synthetic scenarios labelled by an authored environmental hint policy",
+  "limitations": "Not an LLM; no learned real-world physics; advice applies only to the simplified game simulation. Test accuracy measures agreement with the authored policy, not real-world validity.",
+  "seed": 20261214,
+  "models": {
+    "water": {
+      "training_samples": 24000,
+      "held_out_samples": 6000,
+      "held_out_accuracy": 1.0,
+      "tree_nodes": 57
+    },
+    "grid": {
+      "training_samples": 24000,
+      "held_out_samples": 6000,
+      "held_out_accuracy": 1.0,
+      "tree_nodes": 41
+    }
+  }
+}

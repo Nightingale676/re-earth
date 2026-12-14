@@ -1,0 +1,273 @@
+{
+  "version": 1,
+  "kind": "grid",
+  "features": [
+    "IsComplete",
+    "Diagnosed",
+    "GridConnected",
+    "WiringCorrect",
+    "LoadPump",
+    "LoadCold",
+    "LoadLamps",
+    "BatteryKWh",
+    "Cloudy",
+    "FoodTemperature"
+  ],
+  "hints": [
+    "Inspect the main breaker to diagnose the microgrid first.\nThen follow the labelled safe path through the selectors.",
+    "The wiring path is incomplete. Trace solar > charger >\nbattery > fused bus using the three labelled selectors.",
+    "The wiring path is ready. Return to the main breaker to\nenergize the bus, then choose the essential services.",
+    "Battery reserve is under pressure with access lights on.\nShed the lamps so food storage and irrigation can continue.",
+    "The cold-store feeder is off. Food needs reliable cooling;\nenable it and watch temperature and battery reserve.",
+    "The irrigation feeder is off. Enable it to supply the\nwater-storage pump, while keeping food cooling powered.",
+    "All services request 6 kW, but cloud output is only 1.5 kW.\nShed access lights; protect irrigation and food storage.",
+    "Reserve is very low during cloud. Keep nonessential lamps\noff and watch recovery when sunlight returns.",
+    "Essential feeders are enabled. Watch the cloud front,\nreserve and food temperature; avoid unnecessary lighting.",
+    "The grid is commissioned. Keep essential services supplied\nand use the irrigation feeder to support water recovery."
+  ],
+  "tree": {
+    "prediction": 0,
+    "samples": 24000,
+    "confidence": 0.459625,
+    "feature": 1,
+    "threshold": 0.5,
+    "left": {
+      "prediction": 0,
+      "samples": 11962,
+      "confidence": 0.9221702056512289,
+      "feature": 0,
+      "threshold": 0.5,
+      "left": {
+        "prediction": 0,
+        "samples": 11031,
+        "confidence": 1.0
+      },
+      "right": {
+        "prediction": 9,
+        "samples": 931,
+        "confidence": 1.0
+      }
+    },
+    "right": {
+      "prediction": 1,
+      "samples": 12038,
+      "confidence": 0.4608738993188237,
+      "feature": 3,
+      "threshold": 0.5,
+      "left": {
+        "prediction": 1,
+        "samples": 6053,
+        "confidence": 0.91657029572113,
+        "feature": 0,
+        "threshold": 0.5,
+        "left": {
+          "prediction": 1,
+          "samples": 5548,
+          "confidence": 1.0
+        },
+        "right": {
+          "prediction": 9,
+          "samples": 505,
+          "confidence": 1.0
+        }
+      },
+      "right": {
+        "prediction": 2,
+        "samples": 5985,
+        "confidence": 0.46516290726817044,
+        "feature": 2,
+        "threshold": 0.5,
+        "left": {
+          "prediction": 2,
+          "samples": 3003,
+          "confidence": 0.9270729270729271,
+          "feature": 0,
+          "threshold": 0.5,
+          "left": {
+            "prediction": 2,
+            "samples": 2784,
+            "confidence": 1.0
+          },
+          "right": {
+            "prediction": 9,
+            "samples": 219,
+            "confidence": 1.0
+          }
+        },
+        "right": {
+          "prediction": 3,
+          "samples": 2982,
+          "confidence": 0.36183769282360834,
+          "feature": 6,
+          "threshold": 0.5,
+          "left": {
+            "prediction": 4,
+            "samples": 1514,
+            "confidence": 0.4385733157199472,
+            "feature": 5,
+            "threshold": 0.5,
+            "left": {
+              "prediction": 4,
+              "samples": 709,
+              "confidence": 0.9365303244005642,
+              "feature": 0,
+              "threshold": 0.5,
+              "left": {
+                "prediction": 4,
+                "samples": 664,
+                "confidence": 1.0
+              },
+              "right": {
+                "prediction": 9,
+                "samples": 45,
+                "confidence": 1.0
+              }
+            },
+            "right": {
+              "prediction": 5,
+              "samples": 805,
+              "confidence": 0.453416149068323,
+              "feature": 4,
+              "threshold": 0.5,
+              "left": {
+                "prediction": 5,
+                "samples": 395,
+                "confidence": 0.9240506329113924,
+                "feature": 0,
+                "threshold": 0.5,
+                "left": {
+                  "prediction": 5,
+                  "samples": 365,
+                  "confidence": 1.0
+                },
+                "right": {
+                  "prediction": 9,
+                  "samples": 30,
+                  "confidence": 1.0
+                }
+              },
+              "right": {
+                "prediction": 8,
+                "samples": 410,
+                "confidence": 0.8317073170731707,
+                "feature": 0,
+                "threshold": 0.5,
+                "left": {
+                  "prediction": 8,
+                  "samples": 381,
+                  "confidence": 0.89501312335958,
+                  "feature": 7,
+                  "threshold": 0.044955465064454844,
+                  "left": {
+                    "prediction": 7,
+                    "samples": 59,
+                    "confidence": 0.6610169491525424,
+                    "feature": 8,
+                    "threshold": 0.5,
+                    "left": {
+                      "prediction": 8,
+                      "samples": 20,
+                      "confidence": 1.0
+                    },
+                    "right": {
+                      "prediction": 7,
+                      "samples": 39,
+                      "confidence": 1.0
+                    }
+                  },
+                  "right": {
+                    "prediction": 8,
+                    "samples": 322,
+                    "confidence": 0.9968944099378882,
+                    "feature": 7,
+                    "threshold": 0.04921486409024546,
+                    "left": {
+                      "prediction": 8,
+                      "samples": 4,
+                      "confidence": 0.75
+                    },
+                    "right": {
+                      "prediction": 8,
+                      "samples": 318,
+                      "confidence": 1.0
+                    }
+                  }
+                },
+                "right": {
+                  "prediction": 9,
+                  "samples": 29,
+                  "confidence": 1.0
+                }
+              }
+            }
+          },
+          "right": {
+            "prediction": 3,
+            "samples": 1468,
+            "confidence": 0.7350136239782016,
+            "feature": 0,
+            "threshold": 0.5,
+            "left": {
+              "prediction": 3,
+              "samples": 1345,
+              "confidence": 0.8022304832713755,
+              "feature": 7,
+              "threshold": 0.1500701386293863,
+              "left": {
+                "prediction": 3,
+                "samples": 818,
+                "confidence": 1.0
+              },
+              "right": {
+                "prediction": 3,
+                "samples": 527,
+                "confidence": 0.4952561669829222,
+                "feature": 8,
+                "threshold": 0.5,
+                "left": {
+                  "prediction": 4,
+                  "samples": 266,
+                  "confidence": 0.5037593984962406,
+                  "feature": 5,
+                  "threshold": 0.5,
+                  "left": {
+                    "prediction": 4,
+                    "samples": 134,
+                    "confidence": 1.0
+                  },
+                  "right": {
+                    "prediction": 6,
+                    "samples": 132,
+                    "confidence": 0.5454545454545454,
+                    "feature": 4,
+                    "threshold": 0.5,
+                    "left": {
+                      "prediction": 5,
+                      "samples": 60,
+                      "confidence": 1.0
+                    },
+                    "right": {
+                      "prediction": 6,
+                      "samples": 72,
+                      "confidence": 1.0
+                    }
+                  }
+                },
+                "right": {
+                  "prediction": 3,
+                  "samples": 261,
+                  "confidence": 1.0
+                }
+              }
+            },
+            "right": {
+              "prediction": 9,
+              "samples": 123,
+              "confidence": 1.0
+            }
+          }
+        }
+      }
+    }
+  }
+}
